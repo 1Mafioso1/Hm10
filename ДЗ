@@ -1,0 +1,99 @@
+# # Завдання 1 — Контактна книжка
+# contacts = {}
+
+# while True:
+#     print("\n--- Меню ---")
+#     print("1 - Додати контакт")
+#     print("2 - Видалити контакт")
+#     print("3 - Змінити контакт")
+#     print("4 - Показати всі контакти")
+#     print("0 - Вийти")
+
+#     choice = input("Ваш вибір: ")
+
+#     if choice == "1":
+#         name = input("Ім'я: ")
+#         if name in contacts:
+#             print("Контакт вже існує!")
+#         else:
+#             phone = input("Телефон: ")
+#             contacts[name] = phone
+#             print("Контакт додано")
+
+#     elif choice == "2":
+#         name = input("Ім'я для видалення: ")
+#         if name in contacts:
+#             contacts.pop(name)
+#             print("Контакт видалено")
+#         else:
+#             print("Контакт не знайдено")
+
+#     elif choice == "3":
+#         name = input("Ім'я для зміни: ")
+#         if name in contacts:
+#             new_phone = input("Новий телефон: ")
+#             contacts[name] = new_phone
+#             print("Контакт змінено")
+#         else:
+#             print("Контакт не знайдено")
+
+#     elif choice == "4":
+#         if contacts:
+#             print("\n--- Список контактів ---")
+#             for name, phone in contacts.items():
+#                 print(f"{name}: {phone}")
+#         else:
+#             print("Контактів немає")
+
+#     elif choice == "0":
+#         print("Вихід...")
+#         break
+
+#     else:
+#         print("Невірний вибір")
+
+# # Завдання 2
+
+# text = input("Введіть текст: ").lower()
+# words = text.split()
+
+# word_count = {}
+
+# for word in words:
+#     word = word.strip(".,!?")  # убираем знаки
+#     if word in word_count:
+#         word_count[word] += 1
+#     else:
+#         word_count[word] = 1
+
+# for word, count in word_count.items():
+#     print(f"{word}: {count}")
+
+# # Завдання 3
+# rates = {"USD": 40.2, "EUR": 42.5, "PLN": 9.6}
+
+# currency = input("Введіть валюту (USD, EUR, PLN): ").upper()
+# amount = float(input("Введіть суму в гривнях: "))
+
+# if currency in rates:
+#     result = amount / rates[currency]
+#     print(f"Еквівалент: {round(result, 2)} {currency}")
+# else:
+#     print("Такої валюти немає!")
+
+# # Завдання 4
+
+# dictionary = {
+#     "apple": "яблуко",
+#     "cat": "кіт",
+#     "dog": "собака",
+#     "car": "машина",
+#     "house": "будинок"
+# }
+
+# word = input("Введіть слово англійською: ").lower()
+
+# if word in dictionary:
+#     print("Переклад:", dictionary[word])
+# else:
+#     print("Слово не знайдено")
